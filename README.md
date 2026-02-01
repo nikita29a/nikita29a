@@ -1,4 +1,5 @@
 ## Hi there 👋
+![](https://komarev.com/ghpvc/?username=nikita29a)
 
 <!--
 **nikita29a/nikita29a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
